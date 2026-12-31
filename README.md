@@ -3,11 +3,23 @@
 A Streamlit dashboard for a portfolio of fractional property investments.
 **All data in this demo is made up.**
 
+**[▶ Open the live demo](https://staketrack-demo.streamlit.app/)**
+
+![Overview page: key numbers, monthly dividends, late payments and top yields](screenshots/overview.png)
+
 It answers three questions:
 
 - **What do I really earn?** Yearly yield on the money actually invested, next to the advertised yield.
 - **Which properties stopped paying?** Any property without a payment for more than 45 days is flagged.
 - **How is my income changing?** Dividends per month or as a running total.
+
+## Properties page
+
+A sortable table with status and area filters, and a map.
+
+![Properties page: table of properties and a map of Dubai](screenshots/properties.png)
+
+<sub>Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors</sub>
 
 ## Run it
 
