@@ -2,6 +2,7 @@
 
 A Streamlit dashboard for a portfolio of fractional property investments.
 **All data in this demo is made up.**
+This is a personal project, not affiliated with GetStake.
 
 **[▶ Open the live demo](https://staketrack-demo.streamlit.app/)**
 
