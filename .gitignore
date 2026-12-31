@@ -1,0 +1,5 @@
+.env
+*.toml
+__pycache__/
+venv/
+.venv/
